@@ -1,9 +1,9 @@
 <div align="center">
 
 # Hi, I'm Malak Farhan 👋
-### Senior Full-Stack Developer | Laravel • React • Next.js • NestJS
+### Senior Full-Stack Developer | Laravel • React • Next.js • NestJS • React Native
 
-**Turning complex business ideas into fast, scalable, production-ready web & SaaS applications.**
+**Turning complex business ideas into fast, scalable, production-ready web, mobile & SaaS applications.**
 
 [![Available for Hire](https://img.shields.io/badge/Status-Open%20to%20Opportunities%20%26%20Projects-00C853?style=for-the-badge)](https://wa.me/966538415125?text=Hi%20Malak%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect!)
 [![WhatsApp Me](https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966538415125?text=Hi%20Malak%2C%20I%20visited%20your%20GitHub%20and%20want%20to%20discuss%20a%20role%2Fproject.)
@@ -15,20 +15,22 @@
 ---
 
 ### 💡 Why Work With Me?
-- **4+ Years of Production Experience** shipping real-world SaaS, multi-branch ERP/rental platforms, and e-commerce marketplaces.
-- **End-to-End Ownership:** From database architecture & secure REST APIs (**Laravel / NestJS**) to fast, responsive bilingual RTL/LTR UIs (**React / Next.js / Tailwind CSS**) and VPS/Cloud deployment.
-- **Business-Focused:** I don't just write code—I build systems that automate operations, handle payments, and scale smoothly.
+- **4+ Years of Production Experience** shipping enterprise SaaS, ERP/rental systems, multi-vendor e-commerce, and cross-platform mobile apps.
+- **End-to-End Ownership:** From database architecture & secure REST APIs (**Laravel / NestJS**) to bilingual RTL/LTR web interfaces (**React / Next.js / Tailwind CSS**), mobile apps (**React Native**), and VPS/Cloud deployments.
+- **Business-Focused:** I build automated, revenue-ready systems that streamline operations, payments, and customer engagement.
 
 ---
 
 ### 🏆 Proven Live Products & Systems
 | Project | What I Built | Tech Stack |
 | :--- | :--- | :--- |
+| **Complete Event & Exhibition SaaS** | Multi-module conference platform with Abstract submission/review workflows, Exhibition booth management, Workshop scheduling, Event Registrations, Speaker portals & real-time messaging | PHP, Laravel, MySQL, WebSockets |
+| **Almajrah** | ERP workflows, AI automation, cloud apps & bilingual enterprise web platform | Next.js, NestJS, Odoo/APIs, Cloud |
 | **AutoGate & Sakher Rental** | Multi-branch car rental management system, fleet tracking & bilingual admin portal | Laravel, Next.js, MySQL |
-| **sendPlus Now** | Progressive Web App (PWA) for international mobile top-ups & payment gateway integration | Laravel, React, APIs |
-| **Alba Marketplace** | On-demand bilingual (Arabic/English) service booking platform with RBAC | Laravel, Next.js, Tailwind |
+| **Alba Marketplace** | On-demand bilingual (Arabic/English) service booking platform + Customer, Provider & Service React Native apps | Laravel, Next.js, React Native, Tailwind |
+| **sendPlus Now** | Progressive Web App (PWA) for international mobile top-ups & payment gateway integration | Laravel, React, REST APIs |
+| **Zain Store & E-Commerce** | Multi-vendor e-commerce storefronts, multi-warehouse inventory, purchase orders & checkout flows | Laravel, React, Next.js, MySQL |
 | **Product 360° Viewer** | Interactive 360° vehicle & product viewer with automated video frame extraction | NestJS, FFmpeg, Next.js |
-| **Event & Exhibition SaaS** | Multi-module conference platform with speaker portals, agendas & real-time chat | PHP, Laravel, WebSockets |
 
 ---
 
@@ -43,12 +45,12 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-**Frontend:**
+**Frontend & Mobile:**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Cloud & DevOps:**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
