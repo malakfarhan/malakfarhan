@@ -61,9 +61,17 @@
 ---
 <div align="center">
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=334155)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=E2E8F0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=334155">
+  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=E2E8F0">
+</picture>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=10B981&fire=F59E0B&currStreakLabel=0F172A&sideNums=0F172A&currStreakNum=0F172A)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=94A3B8&dates=94A3B8">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=10B981&fire=F59E0B&currStreakLabel=0F172A&currStreakNum=0F172A&sideNums=0F172A&sideLabels=475569&dates=64748B">
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=94A3B8&dates=94A3B8">
+</picture>
 
 </div>
 
