@@ -1,25 +1,71 @@
+<div align="center">
+
 # Hi, I'm Malak Farhan 👋
+### Senior Full-Stack Developer | Laravel • React • Next.js • NestJS
 
-### Full-Stack Software Developer | Laravel • React • Next.js • NestJS
+**Turning complex business ideas into fast, scalable, production-ready web & SaaS applications.**
 
-- Building scalable SaaS platforms, REST APIs, and bilingual web apps
-- **Tech Stack:** PHP, Laravel, MySQL, PostgreSQL, React, Next.js, NestJS, TypeScript, Tailwind CSS, Docker
-- **Portfolio:** [malakfarhan.itshining.com](https://malakfarhan.itshining.com)
-- **Email:** malakfarhandeveloper@gmail.com
+[![Available for Hire](https://img.shields.io/badge/Status-Open%20to%20Opportunities%20%26%20Projects-00C853?style=for-the-badge)](https://wa.me/966538415125?text=Hi%20Malak%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect!)
+[![WhatsApp Me](https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966538415125?text=Hi%20Malak%2C%20I%20visited%20your%20GitHub%20and%20want%20to%20discuss%20a%20role%2Fproject.)
+[![Email Me](https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malakfarhandeveloper@gmail.com?subject=Opportunity%20%2F%20Project%20Inquiry)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-View%20Live%20Work-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malakfarhan.itshining.com)
+
+</div>
+
+---
+
+### 💡 Why Work With Me?
+- **4+ Years of Production Experience** shipping real-world SaaS, multi-branch ERP/rental platforms, and e-commerce marketplaces.
+- **End-to-End Ownership:** From database architecture & secure REST APIs (**Laravel / NestJS**) to fast, responsive bilingual RTL/LTR UIs (**React / Next.js / Tailwind CSS**) and VPS/Cloud deployment.
+- **Business-Focused:** I don't just write code—I build systems that automate operations, handle payments, and scale smoothly.
+
+---
+
+### 🏆 Proven Live Products & Systems
+| Project | What I Built | Tech Stack |
+| :--- | :--- | :--- |
+| **AutoGate & Sakher Rental** | Multi-branch car rental management system, fleet tracking & bilingual admin portal | Laravel, Next.js, MySQL |
+| **sendPlus Now** | Progressive Web App (PWA) for international mobile top-ups & payment gateway integration | Laravel, React, APIs |
+| **Alba Marketplace** | On-demand bilingual (Arabic/English) service booking platform with RBAC | Laravel, Next.js, Tailwind |
+| **Product 360° Viewer** | Interactive 360° vehicle & product viewer with automated video frame extraction | NestJS, FFmpeg, Next.js |
+| **Event & Exhibition SaaS** | Multi-module conference platform with speaker portals, agendas & real-time chat | PHP, Laravel, WebSockets |
+
+---
+
+### 🛠️ Core Tech Stack
+
+**Backend & Databases:**
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Frontend:**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Cloud & DevOps:**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+
+---
+
+<div align="center">
+
+### 📩 Ready to Build Something Great or Hiring for Your Team?
+**Let’s talk—I reply within a few hours.**
+
+📱 **WhatsApp / Call:** `+966 53 841 5125` &nbsp;|&nbsp; 📧 **Email:** `malakfarhandeveloper@gmail.com` &nbsp;|&nbsp; 🌐 **Portfolio:** [malakfarhan.itshining.com](https://malakfarhan.itshining.com)
+
+[![Book a Quick Chat on WhatsApp](https://img.shields.io/badge/Message%20Me%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966538415125?text=Hi%20Malak%2C%20I%20saw%20your%20GitHub%20profile%20and%20want%20to%20connect!)
+
+</div>
 
 <!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=malakfarhan&show_icons=true&theme=tokyonight) -->
-
-<!--
-**malakfarhan/malakfarhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
