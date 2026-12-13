@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Malak Farhan 👋
+
+### Full-Stack Software Developer | Laravel • React • Next.js • NestJS
+
+- Building scalable SaaS platforms, REST APIs, and bilingual web apps
+- **Tech Stack:** PHP, Laravel, MySQL, PostgreSQL, React, Next.js, NestJS, TypeScript, Tailwind CSS, Docker
+- **Portfolio:** [malakfarhan.itshining.com](https://malakfarhan.itshining.com)
+- **Email:** malakfarhandeveloper@gmail.com
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=malakfarhan&show_icons=true&theme=tokyonight)
 
 <!--
 **malakfarhan/malakfarhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
