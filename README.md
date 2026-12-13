@@ -1,19 +1,26 @@
+
 <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:0891B2&height=220&section=header&text=Malak%20Farhan&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Senior%20Full-Stack%20Developer%20%7C%20Backend%20Engineer&descSize=17&descAlignY=57&animation=fadeIn" alt="Malak Farhan" />
 
 # Hi, I'm Malak Farhan 👋
 
 ### Senior Full-Stack Developer | Backend Engineer
 
-**4+ Years of Development Experience | Laravel · Next.js · NestJS · React Native**
+<a href="https://malakfarhan.itshining.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2684FF&center=true&vCenter=true&width=650&height=45&lines=4%2B+Years+of+Professional+Experience;Laravel+%7C+Next.js+%7C+NestJS;Enterprise+SaaS+%7C+ERP+%7C+Mobile+Apps;Building+Secure+and+Scalable+Solutions;Turning+Business+Ideas+into+Reality" alt="Animated Introduction" />
+</a>
 
-**Building secure, scalable and production-ready digital solutions for modern businesses.**
+**Laravel · Next.js · React · NestJS · React Native**
 
-![Profile Views](https://komarev.com/ghpvc/?username=malakfarhan&style=for-the-badge&color=0969DA&label=PROFILE+VIEWS)
+Building secure, scalable and production-ready digital solutions for modern businesses.
 
-[![Available for Hire](https://img.shields.io/badge/Status-Open_to_Opportunities-00C853?style=for-the-badge)](https://wa.me/966538415125)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_My_Work-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malakfarhan.itshining.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966538415125)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malakfarhandeveloper@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=malakfarhan&style=flat-square&color=0969DA&label=PROFILE+VIEWS)
+
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-15803D?style=for-the-badge&logo=checkmarx&logoColor=white)](https://wa.me/966538415125)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malakfarhan.itshining.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966538415125)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malakfarhandeveloper@gmail.com)
 
 </div>
 
@@ -21,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-I am a **Senior Full-Stack Developer with 4+ years of professional experience** designing and developing business-focused web applications, enterprise platforms, REST APIs and cross-platform mobile solutions.
+I am a **Senior Full-Stack Developer with 4+ years of professional experience** designing and developing enterprise applications, scalable backend systems, REST APIs and cross-platform mobile solutions.
 
 I specialize in transforming complex business requirements into secure, maintainable and scalable software.
 
@@ -39,17 +46,17 @@ I specialize in transforming complex business requirements into secure, maintain
 
 ## 🛠️ Technology Stack
 
-### Backend Development
+### ⚙️ Backend Development
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![WebSockets](https://img.shields.io/badge/WebSockets-4353FF?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-### Frontend Development
+### 🎨 Frontend Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -59,21 +66,21 @@ I specialize in transforming complex business requirements into secure, maintain
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Mobile Development
+### 📱 Mobile Development
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![PWA](https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-### Databases & Caching
+### 🗄️ Databases & Caching
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### Cloud, DevOps & Deployment
+### ☁️ Cloud, DevOps & Deployment
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -83,7 +90,7 @@ I specialize in transforming complex business requirements into secure, maintain
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-### Integrations & Specialized Tools
+### 🔌 Integrations & Specialized Tools
 
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
@@ -108,7 +115,10 @@ A comprehensive enterprise platform for managing conferences, exhibitions and pr
 - Speaker portals and participant management.
 - Real-time messaging and administration.
 
-**Stack:** PHP · Laravel · MySQL · WebSockets
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-4353FF?style=flat-square)
 
 ---
 
@@ -124,7 +134,10 @@ Bilingual enterprise platform supporting ERP workflows, AI automation and cloud-
 - Arabic and English interfaces.
 - Cloud-based applications.
 
-**Stack:** Next.js · NestJS · Odoo · REST APIs · Cloud
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 
 ---
 
@@ -140,7 +153,9 @@ Multi-branch vehicle rental and fleet management systems.
 - Fleet tracking.
 - Bilingual management dashboards.
 
-**Stack:** Laravel · Next.js · MySQL
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
@@ -160,7 +175,11 @@ A bilingual service marketplace connecting customers, service providers and fiel
 - Arabic and English RTL/LTR interfaces.
 - Customer, provider and serviceman mobile application roadmap.
 
-**Stack:** Laravel · Next.js · React Native · MySQL · Tailwind CSS
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ---
 
@@ -176,7 +195,11 @@ A recruitment management platform designed to automate candidate information ext
 - Candidate application status tracking.
 - Role and permission management.
 
-**Stack:** Laravel · Next.js · React · MySQL · TypeScript
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
@@ -191,7 +214,10 @@ A Progressive Web Application for international mobile recharge and digital tran
 - REST API integration.
 - Responsive PWA interface.
 
-**Stack:** Laravel · React · REST APIs · PWA
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
 ---
 
@@ -207,7 +233,10 @@ Business-focused e-commerce and inventory management solutions.
 - Purchase order management.
 - Checkout and order workflows.
 
-**Stack:** Laravel · React · Next.js · MySQL
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
@@ -223,7 +252,10 @@ An interactive product and vehicle visualization application with automated vide
 - Backend media processing.
 - Interactive web interface.
 
-**Stack:** Python · TypeScript · FFmpeg · Next.js
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 [![View Repository](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malakfarhan/new_product-360-app)
 
@@ -233,16 +265,16 @@ An interactive product and vehicle visualization application with automated vide
 
 | Domain | Capabilities |
 | :--- | :--- |
-| **Backend Engineering** | REST APIs, MVC, service layers, authentication, authorization |
-| **Enterprise Systems** | ERP, CRM, SaaS, rental systems and business automation |
-| **Database Engineering** | Relational database design, migrations and query optimization |
-| **Application Security** | RBAC, input validation, secure authentication and access control |
-| **Payment Systems** | Payment gateways, wallet workflows and VAT calculations |
-| **Frontend Engineering** | Responsive dashboards, React, Next.js and reusable components |
-| **Mobile Development** | React Native and cross-platform application development |
-| **Real-Time Systems** | WebSockets, notifications and background processing |
-| **Localization** | Arabic/English, RTL/LTR and multilingual interfaces |
-| **Deployment** | Docker, VPS, Linux, cPanel, Vercel and Cloudflare |
+| ⚙️ **Backend Engineering** | REST APIs, MVC, service layers, authentication and authorization |
+| 🏢 **Enterprise Systems** | ERP, CRM, SaaS, rental systems and business automation |
+| 🗄️ **Database Engineering** | Relational database design, migrations and query optimization |
+| 🔐 **Application Security** | RBAC, input validation, secure authentication and access control |
+| 💳 **Payment Systems** | Payment gateways, wallet workflows and VAT calculations |
+| 🎨 **Frontend Engineering** | Responsive dashboards, React, Next.js and reusable components |
+| 📱 **Mobile Development** | React Native and cross-platform application development |
+| ⚡ **Real-Time Systems** | WebSockets, notifications and background processing |
+| 🌍 **Localization** | Arabic/English, RTL/LTR and multilingual interfaces |
+| ☁️ **Deployment** | Docker, VPS, Linux, cPanel, Vercel and Cloudflare |
 
 ---
 
@@ -250,16 +282,19 @@ An interactive product and vehicle visualization application with automated vide
 
 Expanding my backend engineering expertise toward high-performance and distributed systems.
 
+<div align="center">
+
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-1565C0?style=for-the-badge)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-6D28D9?style=for-the-badge)
 
+</div>
+
 **Learning Focus:** Go fundamentals, high-performance APIs, concurrency, microservices architecture, service communication and scalable cloud-native applications.
 
 ---
-
 
 ## 📊 GitHub Analytics
 
@@ -278,6 +313,7 @@ Expanding my backend engineering expertise toward high-performance and distribut
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
   <img width="550" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
 </picture>
+
 </div>
 
 ---
@@ -311,5 +347,7 @@ I am open to professional opportunities, enterprise projects, freelance collabor
 **Clean Code · Secure Architecture · Scalable Solutions · Business Value**
 
 *Thank you for visiting my GitHub profile!*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:0891B2&height=100&section=footer" alt="" />
 
 </div>
