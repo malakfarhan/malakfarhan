@@ -61,11 +61,43 @@
 ---
 <div align="center">
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9)
+  <!-- Most Used Languages -->
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=github_dark&hide_border=false"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=default&hide_border=false"
+    />
+    <img
+      alt="Most Used Languages"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=default"
+    />
+  </picture>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&background=0D1117&border=30363D&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E)
+  <br/><br/>
+
+  <!-- GitHub Streak -->
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com?user=malakfarhan&theme=github-dark-blue&hide_border=false"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://streak-stats.demolab.com?user=malakfarhan&theme=default&hide_border=false"
+    />
+    <img
+      alt="GitHub Streak"
+      src="https://streak-stats.demolab.com?user=malakfarhan&theme=default"
+    />
+  </picture>
 
 </div>
+
+
 <div align="center">
 
 ### 📩 Ready to Build Something Great or Hiring for Your Team?
