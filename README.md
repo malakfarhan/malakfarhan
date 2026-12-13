@@ -44,60 +44,64 @@ I specialize in transforming complex business requirements into secure, maintain
 
 ---
 
+
 ## 🛠️ Technology Stack
 
 ### ⚙️ Backend Development
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![WebSockets](https://img.shields.io/badge/WebSockets-4353FF?style=for-the-badge&logo=socketdotio&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-21262D?style=flat-square&logo=php&logoColor=9999CC)
+![Laravel](https://img.shields.io/badge/Laravel-21262D?style=flat-square&logo=laravel&logoColor=FF4433)
+![NestJS](https://img.shields.io/badge/NestJS-21262D?style=flat-square&logo=nestjs&logoColor=E0234E)
+![Node.js](https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=70B65C)
+![Python](https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=64A5DC)
+![REST API](https://img.shields.io/badge/REST_API-21262D?style=flat-square&logo=swagger&logoColor=85EA2D)
+![WebSockets](https://img.shields.io/badge/WebSockets-21262D?style=flat-square&logo=socketdotio&logoColor=58A6FF)
 
 ### 🎨 Frontend Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-21262D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-21262D?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-21262D?style=flat-square&logo=css&logoColor=58A6FF)
 
 ### 📱 Mobile Development
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![PWA](https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-21262D?style=flat-square&logo=react&logoColor=61DAFB)
+![Android](https://img.shields.io/badge/Android-21262D?style=flat-square&logo=android&logoColor=3DDC84)
+![iOS](https://img.shields.io/badge/iOS-21262D?style=flat-square&logo=apple&logoColor=FFFFFF)
+![PWA](https://img.shields.io/badge/Progressive_Web_Apps-21262D?style=flat-square&logo=pwa&logoColor=A78BFA)
 
 ### 🗄️ Databases & Caching
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-21262D?style=flat-square&logo=mysql&logoColor=64A5DC)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=6296C5)
+![Redis](https://img.shields.io/badge/Redis-21262D?style=flat-square&logo=redis&logoColor=FF4433)
+![Prisma](https://img.shields.io/badge/Prisma-21262D?style=flat-square&logo=prisma&logoColor=FFFFFF)
 
 ### ☁️ Cloud, DevOps & Deployment
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/Linux-21262D?style=flat-square&logo=linux&logoColor=FCC624)
+![cPanel](https://img.shields.io/badge/cPanel-21262D?style=flat-square&logo=cpanel&logoColor=FF6C2C)
+![Vercel](https://img.shields.io/badge/Vercel-21262D?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-21262D?style=flat-square&logo=cloudflare&logoColor=F38020)
 
 ### 🔌 Integrations & Specialized Tools
 
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
-![Payment Gateways](https://img.shields.io/badge/Payment_Gateways-00897B?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/RBAC-3949AB?style=for-the-badge)
-![Queues](https://img.shields.io/badge/Background_Jobs-E65100?style=for-the-badge)
-![Localization](https://img.shields.io/badge/Arabic_%26_English-006C35?style=for-the-badge)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-21262D?style=flat-square&logo=ffmpeg&logoColor=69B94C)
+![Odoo](https://img.shields.io/badge/Odoo-21262D?style=flat-square&logo=odoo&logoColor=C084B8)
+![Payment Gateways](https://img.shields.io/badge/Payment_Gateways-21262D?style=flat-square&logoColor=58A6FF)
+![RBAC](https://img.shields.io/badge/RBAC-21262D?style=flat-square)
+![Background Jobs](https://img.shields.io/badge/Background_Jobs-21262D?style=flat-square)
+![Localization](https://img.shields.io/badge/Arabic_%26_English-21262D?style=flat-square)
+
+---
+
 
 ---
 
