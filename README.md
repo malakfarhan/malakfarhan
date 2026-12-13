@@ -61,9 +61,9 @@
 ---
 <div align="center">
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=tokyonight)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=334155)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=10B981&fire=F59E0B&currStreakLabel=0F172A&sideNums=0F172A&currStreakNum=0F172A)
 
 </div>
 
