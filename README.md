@@ -263,35 +263,28 @@ Expanding my backend engineering expertise toward high-performance and distribut
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- GitHub Stats -->
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=malakfarhan&show_icons=true&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=malakfarhan&show_icons=true&theme=default&hide_border=false&include_all_commits=true&count_private=true" />
-  <img width="49%" alt="GitHub Statistics" src="https://github-readme-stats.vercel.app/api?username=malakfarhan&show_icons=true&theme=default" />
-</picture>
-
-<!-- Most Used Languages -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=github_dark&langs_count=8&hide_border=false" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=default&langs_count=8&hide_border=false" />
-  <img width="40%" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&theme=default&langs_count=8" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&langs_count=8&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&langs_count=8&bg_color=FFFFFF&border_color=D0D7DE&title_color=0969DA&text_color=24292F" />
+  <img width="400" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&langs_count=8&bg_color=FFFFFF&border_color=D0D7DE&title_color=0969DA&text_color=24292F" />
 </picture>
 
 <br/><br/>
 
-<!-- GitHub Streak -->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=malakfarhan&theme=github-dark-blue&hide_border=false" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=malakfarhan&theme=default&hide_border=false" />
-  <img width="85%" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=malakfarhan&theme=default" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
+  <img width="550" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
 </picture>
+
+</div>
+
+---
 
 </div>
 
