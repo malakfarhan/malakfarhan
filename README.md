@@ -61,20 +61,11 @@
 ---
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=E2E8F0">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=334155">
-  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=E2E8F0">
-</picture>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malakfarhan&layout=compact&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=94A3B8&dates=94A3B8">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=10B981&fire=F59E0B&currStreakLabel=0F172A&currStreakNum=0F172A&sideNums=0F172A&sideLabels=475569&dates=64748B">
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&hide_border=true&background=00000000&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=94A3B8&dates=94A3B8">
-</picture>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=malakfarhan&background=0D1117&border=30363D&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E)
 
 </div>
-
 <div align="center">
 
 ### 📩 Ready to Build Something Great or Hiring for Your Team?
