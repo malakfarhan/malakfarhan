@@ -1,13 +1,10 @@
-
 <div align="center">
 
 # Hi, I'm Malak Farhan 👋
 
 ### Senior Full-Stack Developer | Backend Engineer
 
-<a href="https://malakfarhan.itshining.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2684FF&center=true&vCenter=true&width=700&lines=4%2B+Years+of+Development+Experience;Laravel+%7C+Next.js+%7C+NestJS;Web+%7C+Mobile+%7C+Enterprise+SaaS;Building+Scalable+Business+Solutions" alt="Typing SVG" />
-</a>
+**4+ Years of Development Experience | Laravel · Next.js · NestJS · React Native**
 
 **Building secure, scalable and production-ready digital solutions for modern businesses.**
 
@@ -281,27 +278,7 @@ Expanding my backend engineering expertise toward high-performance and distribut
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
   <img width="550" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=malakfarhan&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A" />
 </picture>
-
 </div>
-
----
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=malakfarhan&theme=github-compact&hide_border=true&area=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=malakfarhan&bg_color=ffffff&color=24292f&line=0969da&point=1a7f37&area=true&hide_border=true" />
-  <img width="100%" alt="GitHub Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=malakfarhan&bg_color=ffffff&color=24292f&line=0969da&point=1a7f37&area=true&hide_border=true" />
-</picture>
-
-</div>
-
 
 ---
 
